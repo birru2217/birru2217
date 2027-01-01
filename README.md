@@ -45,6 +45,7 @@
 | **🍽️ Riyad Fast Food** | `PHP 8.2` · `MariaDB` · `Kotlin Android APK` · `ML Kit Receipt OCR/QR` · `FCM 5-min Order Ring` · `Biometric Fingerprint` · `Liqii / Credit System` · `EN / OM / AM` | [🌐 Live App](https://riyadfood.app) |
 | **☕ Garba Ano Cafe** | `Cloudflare Workers` · `React / Vite` · `QR Digital Menu & Table Ordering` · `ETB / USD` · `EN / OM / AM` | [🌐 Live Menu](https://garba-cafe.bulehora.workers.dev/) · [📂 Public Menu Repo](https://github.com/birru2217/GarbaAnoCafe-menu) |
 | **💼 Info+ Job Board & Call Center** | `Full-Stack Job Platform` · `OAuth` · `Telegram 2FA OTP` · `PWA / APK` | [🌐 Live Platform](https://infoplus.free.nf) |
+| **📅 Ethiopian Calendar Toolkit** | `Zero-Dependency` · `PHP 8` · `JavaScript ESM` · `Gregorian ↔ Ethiopian` · `EN / OM / AM` · `MIT` | [📂 Open-Source Repo](https://github.com/birru2217/ethiopian-calendar-toolkit) |
 | **🌐 Biruk.dev Portfolio** | Interactive showcase of **16+ production & engineering projects** | [🌐 Visit Portfolio](https://birru2217.github.io/portfolio/) |
 
 </div>
